@@ -33,5 +33,5 @@ class Asteroid(CircleShape):
             radius = self.radius - ASTEROID_MIN_RADIUS
             asteroid_one = Asteroid(*self.position, radius=radius)
             asteroid_two = Asteroid(*self.position, radius=radius)
-            asteroid_one.velocity = first_velocity * 1.2
-            asteroid_two.velocity = second_velocity * 1.2
+            asteroid_one.velocity = first_velocity * 1.5
+            asteroid_two.velocity = second_velocity * 1.5
